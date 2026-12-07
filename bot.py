@@ -13,8 +13,8 @@ from telegram.ext import (
     filters,
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_TELEGRAM_BOT_TOKEN")
-OPENAI_KEY = os.getenv("OPENAI_API_KEY", "YOUR_OPENAI_API_KEY")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9014772615:AAGYQKzmyfX8StUKMuzHkfuxOrX_fhMRBxM")
+OPENAI_KEY = os.getenv("OPENAI_API_KEY", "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")
 MODEL = os.getenv("OPENAI_MODEL", "gpt-5")  # latest model ka naam yahan change karo
 
 SYSTEM_PROMPT = (
