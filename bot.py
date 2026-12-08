@@ -56,8 +56,6 @@ def main():
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, reply))
     logger.info("Bot chal gaya...")
     app.run_polling()
-
-
-if __name__ == "__main__":
+    if __name__ == "__main__":
     main()
     
